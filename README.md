@@ -9,4 +9,4 @@ Aby uruchomić aplikację należy:
 
 Kontener powinien się zbudować i dodać do listy. Na ekranie pokaże się menu główne aplikacji zawierające minimalistyczną listę nadchodzących hackathonów. Unikalnym elementem aplikacji webowej jest możliwość zapisania się do newslettera, który informuje o najbliższych wydarzeniach.
 
-<img width="1897" height="938" alt="image" src="https://github.com/user-attachments/assets/ee7e1079-0d21-4672-b275-e777f40688fd" />
+<img width="849" height="616" alt="stronka" src="https://github.com/user-attachments/assets/a0c89461-ea42-401d-95af-4fd350787100" />
